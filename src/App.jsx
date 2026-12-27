@@ -20,7 +20,7 @@ const PROJECTS = [
     title: 'RBT Concepts AutoPOS',
     badge: 'Built with Antigravity',
     summary:
-      'Multi-device inventory & POS system for aftermarket car accessories shops, unifying Windows desktop billing, Android tablet/phone clients, and role-based access.',
+      'A complete billing and stock-tracking system for car accessory shops. Staff can bill customers quickly on a laptop or phone, while the owner can check real-time inventory and profits remotely without exposing sensitive cost data.',
     stack: ['React', 'Node.js', 'Express', 'SQLite (WAL)', 'Capacitor Android'],
     visibility: 'Private / Case Study',
     isPrivate: true,
@@ -29,9 +29,9 @@ const PROJECTS = [
   },
   {
     title: 'AtithiSetu Chhattisgarh',
-    badge: 'Operations',
+    badge: 'Hospitality',
     summary:
-      'Streamlined visitor, hospitality, and regional operations portal designed for fast check-ins, structured record-keeping, and low-friction staff workflows.',
+      'An all-in-one manager for cafes and small hotels. It handles table orders, kitchen screens, room bookings, staff attendance, and salary slips in one place so nothing gets lost at the end of a shift.',
     stack: ['React', 'Tailwind CSS', 'Node.js', 'REST API'],
     visibility: 'Private / Case Study',
     isPrivate: true,
@@ -42,7 +42,7 @@ const PROJECTS = [
     title: 'HospitalOS India',
     badge: 'Healthcare',
     summary:
-      'Modular clinic and hospital management system covering patient queues, billing, and department coordination with a clean, keyboard-friendly UI.',
+      'A digital front-desk and bed-management system for small hospitals and clinics. It replaces paper registers with instant patient IDs, doctor token queues, and a live view of available ICU and general beds.',
     stack: ['React', 'Vite', 'Express', 'SQLite'],
     visibility: 'Private / Case Study',
     isPrivate: true,
@@ -53,19 +53,19 @@ const PROJECTS = [
     title: 'CG Tender Intelligence',
     badge: 'Automation',
     summary:
-      'Automated tender discovery and intelligence pipeline that filters, structures, and surfaces relevant regional procurement opportunities.',
-    stack: ['Python', 'Automation', 'Data Pipelines', 'Web Scraping'],
+      'An Android app that automatically watches government tender portals in Chhattisgarh and sends clean alerts on new bids, deadline changes, and awarded contracts so contractors never miss an opportunity.',
+    stack: ['Python', 'Android', 'Automation', 'Data Pipelines'],
     visibility: 'Private / Case Study',
     isPrivate: true,
     demoUrl: '#demo-tender',
     repoUrl: null,
   },
   {
-    title: 'PhysioPlus Clinic',
+    title: 'Physioplus Clinic',
     badge: 'Healthcare',
     summary:
-      'Clinic management and patient workflow application with high-contrast dark UI, tabular metrics, and fast keyboard navigation.',
-    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
+      'An offline-first tablet app for physiotherapy clinics. Doctors can log patient visits, treatment history, and daily earnings right at the bedside—even when the clinic Wi-Fi is down.',
+    stack: ['React', 'TypeScript', 'Dexie.js', 'Capacitor Android'],
     visibility: 'Private / Case Study',
     isPrivate: true,
     demoUrl: '#demo-physioplus',
@@ -75,11 +75,33 @@ const PROJECTS = [
     title: 'Shiv Transport',
     badge: 'Logistics',
     summary:
-      'Fleet, trip, and transport operations dashboard built for real-time dispatch tracking and tabular financial clarity.',
+      'A bilingual (English & Hindi) website for a transport and crane service in Bilaspur, making it effortless for both corporate clients and local operators to book and coordinate fleet services.',
     stack: ['React', 'Vite', 'Tailwind CSS'],
     visibility: 'Private / Case Study',
     isPrivate: true,
     demoUrl: '#demo-shivtransport',
+    repoUrl: null,
+  },
+  {
+    title: 'Matka Chai',
+    badge: 'Small Business',
+    summary:
+      'A simple mobile credit ledger (Khata) and stock tracker for tea stalls and small shops, helping owners record daily sales, pending customer tabs, and low-stock alerts in seconds.',
+    stack: ['React', 'Vite', 'Tailwind CSS', 'Capacitor Android'],
+    visibility: 'Private / Case Study',
+    isPrivate: true,
+    demoUrl: '#demo-matkachai',
+    repoUrl: null,
+  },
+  {
+    title: 'VNM Solar Form',
+    badge: 'Clean Energy',
+    summary:
+      'A digital consent portal for a 72-flat apartment society to collect owner approvals and electricity-credit preferences for rooftop solar, complete with printable receipts and automatic Google Sheets tracking.',
+    stack: ['HTML/CSS/JS', 'Google Apps Script'],
+    visibility: 'Private / Case Study',
+    isPrivate: true,
+    demoUrl: '#demo-vnmsolar',
     repoUrl: null,
   },
 ];
