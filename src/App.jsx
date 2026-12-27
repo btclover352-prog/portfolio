@@ -33,10 +33,10 @@ const PROJECTS = [
     summary:
       'Streamlined visitor, hospitality, and regional operations portal designed for fast check-ins, structured record-keeping, and low-friction staff workflows.',
     stack: ['React', 'Tailwind CSS', 'Node.js', 'REST API'],
-    visibility: 'Public / Repo',
-    isPrivate: false,
+    visibility: 'Private / Case Study',
+    isPrivate: true,
     demoUrl: '#demo-atithisetu',
-    repoUrl: 'https://github.com/saishyamvanka',
+    repoUrl: null,
   },
   {
     title: 'HospitalOS India',
@@ -58,6 +58,28 @@ const PROJECTS = [
     visibility: 'Private / Case Study',
     isPrivate: true,
     demoUrl: '#demo-tender',
+    repoUrl: null,
+  },
+  {
+    title: 'PhysioPlus Clinic',
+    badge: 'Healthcare',
+    summary:
+      'Clinic management and patient workflow application with high-contrast dark UI, tabular metrics, and fast keyboard navigation.',
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
+    visibility: 'Private / Case Study',
+    isPrivate: true,
+    demoUrl: '#demo-physioplus',
+    repoUrl: null,
+  },
+  {
+    title: 'Shiv Transport',
+    badge: 'Logistics',
+    summary:
+      'Fleet, trip, and transport operations dashboard built for real-time dispatch tracking and tabular financial clarity.',
+    stack: ['React', 'Vite', 'Tailwind CSS'],
+    visibility: 'Private / Case Study',
+    isPrivate: true,
+    demoUrl: '#demo-shivtransport',
     repoUrl: null,
   },
 ];
