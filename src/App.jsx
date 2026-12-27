@@ -68,6 +68,7 @@ const PROJECTS = [
     stack: ['React', 'TypeScript', 'Dexie.js', 'Capacitor Android'],
     visibility: 'Private / Case Study',
     isPrivate: true,
+    image: '/media/physioplus-clinic.png',
     demoUrl: '#demo-physioplus',
     repoUrl: null,
   },
@@ -79,6 +80,7 @@ const PROJECTS = [
     stack: ['React', 'Vite', 'Tailwind CSS'],
     visibility: 'Private / Case Study',
     isPrivate: true,
+    image: '/media/shiv-transport.png',
     demoUrl: '#demo-shivtransport',
     repoUrl: null,
   },
@@ -101,6 +103,7 @@ const PROJECTS = [
     stack: ['HTML/CSS/JS', 'Google Apps Script'],
     visibility: 'Private / Case Study',
     isPrivate: true,
+    image: '/media/vnm-solar-form.png',
     demoUrl: '#demo-vnmsolar',
     repoUrl: null,
   },
@@ -230,6 +233,16 @@ export default function App() {
                 className={`flex flex-col justify-between rounded-xl border p-6 transition ${border} ${cardBg}`}
               >
                 <div className="space-y-4">
+                  {project.image && (
+                    <div className={`overflow-hidden rounded-lg border ${border}`}>
+                      <img
+                        src={project.image}
+                        alt={`${project.title} screenshot`}
+                        className="h-44 w-full object-cover object-top"
+                        loading="lazy"
+                      />
+                    </div>
+                  )}
                   <div className="flex items-start justify-between gap-3">
                     <h3 className="text-lg font-semibold tracking-tight">
                       {project.title}
